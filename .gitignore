@@ -1,0 +1,18 @@
+# Temporary and meta files
+explication.txt
+patch_nb.py
+patch_nb_env.py
+patch_nb_imports.py
+test_arff.py
+inspect_nb.py
+*.tmp
+.gemini/
+brain/
+.ipynb_checkpoints/
+__pycache__/
+*.arff
+*.pyc
+
+# Data
+# Excluding the large csv if you want, but it's ~5MB, usually fine
+# dutch_census.csv
